@@ -1,0 +1,111 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Frontend builds and caches
+dist/
+dist-ssr/
+.vite/
+.cache/
+coverage/
+*.lcov
+.nyc_output/
+
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.dmypy.json
+.pyright/
+*.egg-info/
+.eggs/
+build/
+develop-eggs/
+downloads/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Test and coverage output
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+nosetests.xml
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# Logs and runtime output
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.pid
+*.pid.lock
+
+# Databases and local data
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Editors and IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+Implementation/thoughts.md
+*.code-workspace
+.history/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Package manager files
+*.tgz
+.yarn-integrity
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Jupyter
+.ipynb_checkpoints/
